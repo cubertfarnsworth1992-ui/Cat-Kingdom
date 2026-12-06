@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#18251f" />
+    <meta name="description" content="Cat Kingdom – ein mathematisches Katzen-Rollenspiel." />
+    <title>Cat Kingdom – Das Katzenreich</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">♜</span><div><strong>CAT KINGDOM</strong><small>Das mathematische Katzenreich</small></div></div>
+        <div class="resources"><span class="resource-chip">✦ <b id="gold-value">0</b> Gold</span><span class="resource-chip">🐾 <b id="level-value">1</b> Level</span></div>
+        <nav class="main-nav" aria-label="Spielbereiche">
+          <button data-panel="tasks">✎ Aufgaben</button>
+          <button data-panel="shop">⚒ Shop</button>
+          <button data-panel="character">♟ Character</button>
+          <button data-panel="hunt">⚔ Jagd</button>
+        </nav>
+      </header>
+      <main class="game-shell">
+        <div class="scene-wrap">
+          <div id="game-canvas" aria-label="Spielszene"></div>
+          <div class="scene-hud" id="scene-hud"></div>
+          <div class="scene-caption" id="scene-caption">Dein kleines Reich</div>
+          <aside class="advisor" id="advisor" aria-live="polite">
+            <div class="advisor-portrait">♜</div>
+            <div class="advisor-copy"><strong>Dein Berater</strong><p id="advisor-message">Willkommen zurück, mein Lehnsherr!</p></div>
+          </aside>
+        </div>
+      </main>
+      <div id="modal-root"></div>
+      <div id="toast-root" aria-live="polite"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
